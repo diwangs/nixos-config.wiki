@@ -1,11 +1,12 @@
 # Table of Content
-- [[Provisioning|Provisioning/Provisioning]]
+- [[Provisioning|Provisioning]]
   - [[Linux Server|Provisioning a Linux Server]]
+  - [[NixOS VM|Provisioning a NixOS VM]]
 - Architecture
   - Secret
   - Network
 - Externalities
-  - Firmware
-  - TPM
-  - Disk
-  - YubiKey
+  - [[UEFI|UEFI]]
+  - [[TPM2|TPM2]]
+  - [[Disk|Disk]]
+  - [[YubiKey|YubiKey]]
