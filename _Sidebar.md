@@ -6,7 +6,7 @@
   - Secret
   - Network
 - Externalities
+  - [[Disk|Disk]]
   - [[UEFI|UEFI]]
   - [[TPM2|TPM2]]
-  - [[Disk|Disk]]
   - [[YubiKey|YubiKey]]
