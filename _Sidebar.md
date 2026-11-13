@@ -1,6 +1,6 @@
 # Table of Content
-- [[Provisioning/Provisioning|Provisioning]]
-  - [[Provisioning/Provisioning a Linux Server|Linux Server]]
+- [[Provisioning|Provisioning/Provisioning]]
+  - [[Linux Server|Provisioning a Linux Server]]
 - Architecture
   - Secret
   - Network
