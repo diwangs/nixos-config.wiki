@@ -1,6 +1,10 @@
 # Table of Content
-- [[New Machine|New Machine]]
-- External Component
+- [[Provisioning/Provisioning|Provisioning]]
+  - [[Provisioning/Provisioning a Linux Server|Linux Server]]
+- Architecture
+  - Secret
+  - Network
+- Externalities
   - Firmware
   - TPM
   - Disk

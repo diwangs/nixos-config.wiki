@@ -1,1 +1,3 @@
-Welcome to the nixos-config wiki!
+# diwangs' OS Config
+
+Welcome to the wiki! Consult the sidebar for more info.
